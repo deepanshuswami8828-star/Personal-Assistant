@@ -1,0 +1,55 @@
+{
+  "tools": [
+    {
+      "name": "read_url_content",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "read_url_content"
+    },
+    {
+      "name": "tavily_web_search",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "tavily_web_search"
+    },
+    {
+      "name": "google_calendar_list_events_for_date",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_list_events_for_date"
+    },
+    {
+      "name": "google_calendar_get_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_get_event"
+    },
+    {
+      "name": "google_calendar_create_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_create_event"
+    },
+    {
+      "name": "gmail_read_emails",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_read_emails"
+    },
+    {
+      "name": "gmail_send_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_send_email"
+    }
+  ],
+  "interrupt_config": {
+    "https://tools.langchain.com::read_url_content::Fleet": false,
+    "https://tools.langchain.com::tavily_web_search::Fleet": false,
+    "https://tools.langchain.com::google_calendar_list_events_for_date::Fleet": false,
+    "https://tools.langchain.com::google_calendar_get_event::Fleet": false,
+    "https://tools.langchain.com::google_calendar_create_event::Fleet": true,
+    "https://tools.langchain.com::gmail_read_emails::Fleet": false,
+    "https://tools.langchain.com::gmail_send_email::Fleet": true
+  }
+}

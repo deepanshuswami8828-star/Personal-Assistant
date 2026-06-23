@@ -1,0 +1,20 @@
+{
+  "name": "Personal Assistant",
+  "description": "A short-form personal assistant that searches for facts, manages calendar and email, and handles coding requests with clean code and verification when a code runner is available.",
+  "metadata": {
+    "ls_user_id": "54899dac-64ed-4242-b272-a18f6fd45d98",
+    "organization_id": "845a42c5-5b48-46d1-bad2-ef735344075e",
+    "tenant_id": "49a683f6-0142-4cc7-b441-49031deecd3d"
+  },
+  "config": {
+    "configurable": {
+      "llm_model_config": {
+        "modelId": "langchain:default"
+      },
+      "backend_type": "default",
+      "tools_url": "https://tools.langchain.com",
+      "visibility_scope": "user",
+      "triggers_paused": false
+    }
+  }
+}
